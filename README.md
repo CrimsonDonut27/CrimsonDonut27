@@ -1,16 +1,20 @@
-## Hi there 👋
 
-<!--
-**CrimsonDonut27/CrimsonDonut27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
+  A fitness tracker (progressive overload)
+  
 - 🌱 I’m currently learning ...
+  Python and Machine Learning
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
+  Python
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
+  IG - 
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
+What I've made:
+Side scroller game with parry/deflect mechanic made using Pygame
+E-Commerce Sports Webapp (not deployed)
+
